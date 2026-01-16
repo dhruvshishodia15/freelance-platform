@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/freelance-platform/static/css/main.e6c13ad2.css",
+    "main.js": "/freelance-platform/static/js/main.3813c574.js",
+    "static/js/453.d7446e4a.chunk.js": "/freelance-platform/static/js/453.d7446e4a.chunk.js",
+    "index.html": "/freelance-platform/index.html",
+    "main.e6c13ad2.css.map": "/freelance-platform/static/css/main.e6c13ad2.css.map",
+    "main.3813c574.js.map": "/freelance-platform/static/js/main.3813c574.js.map",
+    "453.d7446e4a.chunk.js.map": "/freelance-platform/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3813c574.js"
+  ]
+}
